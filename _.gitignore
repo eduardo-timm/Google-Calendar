@@ -1,0 +1,4 @@
+.env
+lembrete.log
+__pycache__/
+venv/
